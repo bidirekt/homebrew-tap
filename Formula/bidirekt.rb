@@ -5,23 +5,23 @@ class Bidirekt < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/bidirekt/cli/releases/download/v0.5.0/bidirekt_0.5.0_darwin_arm64.tar.gz"
-      sha256 "8edebc63eec77944116bcfb1eade333f2b6fa7522cb691058c61d3cfe85c834c"
+      url "https://github.com/bidirekt/cli/releases/download/v0.6.0/bidirekt_0.6.0_darwin_arm64.tar.gz"
+      sha256 "2c9213b41a668c71bcc05d31398861b52cefba0933d1bb69f3d561ab72b92493"
     end
     on_intel do
-      url "https://github.com/bidirekt/cli/releases/download/v0.5.0/bidirekt_0.5.0_darwin_amd64.tar.gz"
-      sha256 "bfa864d19af9a34a09bf52d5af6b2a7a715ae0d470c8425b24672cd57349f371"
+      url "https://github.com/bidirekt/cli/releases/download/v0.6.0/bidirekt_0.6.0_darwin_amd64.tar.gz"
+      sha256 "636f47ea6354373f9d1673d5da221c075432ebf5ae49da340af5fc39f5fd6fd6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/bidirekt/cli/releases/download/v0.5.0/bidirekt_0.5.0_linux_arm64.tar.gz"
-      sha256 "c96586a3313b819e5bc033c7a6d4ffb70488e7ad459cf16c7727c7999e2dc5e9"
+      url "https://github.com/bidirekt/cli/releases/download/v0.6.0/bidirekt_0.6.0_linux_arm64.tar.gz"
+      sha256 "3429626ebe5434c978a7656d8bbbcca49104dacceb4dcfc41d7c80948e8258a6"
     end
     on_intel do
-      url "https://github.com/bidirekt/cli/releases/download/v0.5.0/bidirekt_0.5.0_linux_amd64.tar.gz"
-      sha256 "81fd6ccbafd1bf7b1df8a25e2a28399fa08f37b72886fe822b391ff688ea0ddd"
+      url "https://github.com/bidirekt/cli/releases/download/v0.6.0/bidirekt_0.6.0_linux_amd64.tar.gz"
+      sha256 "4ff563ed866f5749ac59ca12991035d2311437353a36b160f5e1495725cb084e"
     end
   end
 
