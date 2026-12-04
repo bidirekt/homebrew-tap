@@ -18,7 +18,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 PLATFORMS = ["darwin_arm64", "darwin_amd64", "linux_arm64", "linux_amd64"]
 FORMULAS = {
     "bidirekt": {"repo": "cli", "archive": "bidirekt"},
-    "bidirekt-broker": {"repo": "broker", "archive": "bidirekt-broker"},
+    "bidirekt-broker": {"repo": "bidirekt", "archive": "bidirekt-broker"},
 }
 
 
