@@ -5,23 +5,23 @@ class BidirektBroker < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/bidirekt/bidirekt/releases/download/v0.10.1/bidirekt-broker_0.10.1_darwin_arm64.tar.gz"
-      sha256 "a867c47f3387f67ccc1ce8381ee2ac738b67f4306c6886b78235dc4e17ec3674"
+      url "https://github.com/bidirekt/bidirekt/releases/download/v0.11.0/bidirekt-broker_0.11.0_darwin_arm64.tar.gz"
+      sha256 "a660e13b08ba20117cf2c0ad1d59f2c95ceefe39c66e60d16f76f80511515174"
     end
     on_intel do
-      url "https://github.com/bidirekt/bidirekt/releases/download/v0.10.1/bidirekt-broker_0.10.1_darwin_amd64.tar.gz"
-      sha256 "c35f5082bcb25f91230ba6f2e83b472f7d91d5da555846f62577e365efeb9454"
+      url "https://github.com/bidirekt/bidirekt/releases/download/v0.11.0/bidirekt-broker_0.11.0_darwin_amd64.tar.gz"
+      sha256 "f85fe481f9d16441d33ad7b8a6879c75b4a6b26e52860731f726c671125ef009"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/bidirekt/bidirekt/releases/download/v0.10.1/bidirekt-broker_0.10.1_linux_arm64.tar.gz"
-      sha256 "1f0b9c30386f056edcb2e76b5607f92bf5240cb342bb9e3683e75f266f681eef"
+      url "https://github.com/bidirekt/bidirekt/releases/download/v0.11.0/bidirekt-broker_0.11.0_linux_arm64.tar.gz"
+      sha256 "f05fb7f12a621b4eaf334d79c26e8109d64285e63500a87cc2f1a4f9da7fe73f"
     end
     on_intel do
-      url "https://github.com/bidirekt/bidirekt/releases/download/v0.10.1/bidirekt-broker_0.10.1_linux_amd64.tar.gz"
-      sha256 "8fb616950a83e3acfecbe10e2e689509ac2ddc47c76ea4ef700bcf73264924ea"
+      url "https://github.com/bidirekt/bidirekt/releases/download/v0.11.0/bidirekt-broker_0.11.0_linux_amd64.tar.gz"
+      sha256 "c6c22f64092e2c3706ed5a4a1c5f6775ea419889c72b12b0d51b40332bd82887"
     end
   end
 
